@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <listeners>
+        <listener class-name="utilities.MyTestListener"> </listener>
+    </listeners>
+    <test verbose="2" preserve-order="true" name="US03Test using Allure report">
+        <classes>
+            <class name="tests.US03Test">
+                <methods>
+                    <include name="US_03_test01_placeholderDisplayed"/>
+                    <include name="US_03_test02_requiredFields"/>
+                    <include name="US_03_test03_invalidCharacters"/>
+                    <include name="US_03_test04_validInput"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
